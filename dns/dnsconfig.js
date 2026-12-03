@@ -54,4 +54,7 @@ D("unaudio.ar", REG_NONE,
 
 	A("@", "66.94.113.102", CF_PROXY_ON),
 	A("www", "66.94.113.102", CF_PROXY_ON),
+
+	// Google Cloud Identity domain verification (gcp-foundation step 1). Keep: removing it un-verifies the domain.
+	TXT("@", "google-site-verification=ol7VqkkD92ZBKYOzOrAC0e95_4D8pmsD-AOGpLW3Akc"),
 );
