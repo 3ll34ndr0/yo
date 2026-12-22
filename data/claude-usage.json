@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T20:48:00-03:00",
+ "generated_at": "2026-12-22T08:09:48-03:00",
  "note": "Daily Claude Code usage per model. Cost = estimate at API list prices.",
  "unpriced_models": [
   "claude-haiku-5-5",
@@ -1180,6 +1180,22 @@
     "cache_read": 22383805,
     "cache_write": 775267,
     "cost": 12.6062
+   }
+  },
+  "2026-12-21": {
+   "claude-haiku-5-5": {
+    "input": 28,
+    "output": 41185,
+    "cache_read": 816976,
+    "cache_write": 540725,
+    "cost": 0
+   },
+   "claude-opus-5-5": {
+    "input": 454,
+    "output": 154894,
+    "cache_read": 20457382,
+    "cache_write": 449572,
+    "cost": 10.7877
    }
   }
  }
